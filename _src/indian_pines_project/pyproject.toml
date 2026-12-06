@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gan-kltn-reconstructed"
+version = "0.1.0"
+description = "Reconstructed Indian Pines imbalance experiments for a 3D-HyperGAMO thesis"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "tensorflow==2.20.0",
+  "numpy==2.0.2",
+  "scipy>=1.13,<2",
+  "scikit-learn>=1.5,<2",
+  "joblib>=1.4,<2",
+  "pandas>=2.2,<3",
+]
+
+[tool.setuptools.packages.find]
+include = ["gan_kltn*"]
+

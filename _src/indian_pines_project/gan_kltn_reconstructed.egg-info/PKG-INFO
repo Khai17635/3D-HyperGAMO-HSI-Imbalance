@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: gan-kltn-reconstructed
+Version: 0.1.0
+Summary: Reconstructed Indian Pines imbalance experiments for a 3D-HyperGAMO thesis
+Requires-Python: <3.13,>=3.11
+License-File: NOTICE.md
+License-File: AUTHORS.md
+Requires-Dist: tensorflow==2.20.0
+Requires-Dist: numpy==2.0.2
+Requires-Dist: scipy<2,>=1.13
+Requires-Dist: scikit-learn<2,>=1.5
+Requires-Dist: joblib<2,>=1.4
+Requires-Dist: pandas<3,>=2.2
+Dynamic: license-file
